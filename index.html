@@ -2,23 +2,67 @@
 <html>
     <head>
         <title>sabi online store</title>
-    </head>
+        <style>
+            .first-section{
+                display:flex;
+                align-items: center;
+                gap:20px;
+                padding: 20px;
+                justify-content: center;
+            }
 
-    <body>
-        <header>
-            <p>call: 0770678798</p>
-            <p>email: sabi@gmail.com</p>
-            <p>whatsapp: 0778654323</p>
+            .first-image img{
+                border-color: grey;
+                border-width: 1px;
+                border-style: solid;
+                border-radius:25px;
+                object-fit: cover;
+                
+            }
+                
+            
+        </style>
+
+        <link rel="stylesheet" href="./styles.css">
+
+    <body style="font-family: sans-serif;">
+        <header 
+        style="color: blue; 
+        font-size: 30px; 
+        display:flex; 
+        gap: 20px;">
+            <p>Call: 0770678798</p>
+            <p>Email: sabi@gmail.com</p>
+            <p>WhatsApp: 0778654323</p>
         </header>
-
-    <nav>
+  <!--nav bar-->
+    <nav 
+    style="display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px;
+    background-color: chocolate;
+    color: white">
         <div>
-            <img src="./img.webp.jpg" alt="sabi"/>
+            <img src="./logo.png" alt="sabi" 
+            style="width: 100px;
+            border-color: wheat;
+            border-width: 1px;
+            border-style: solid;
+            border-radius: 50px;
+            margin: 2px;
+            padding: 10px;"
+            />
 
         </div>
 
         <div>
-            <ul>
+            <ul 
+            style="display:flex; 
+            gap: 20px; 
+            list-style: none; 
+            font-size: 18px;
+            align-items: end;">
                 <li>Home</li>
                 <li>About us</li>
                 <li>products</li>
@@ -29,10 +73,10 @@
             <button>Cart</button>
         </div>
     </nav>
-    
-    <section>
-        <div>
-            <img src="./img.webp.jpg" alt="leave"/>
+  <!--first section-->  
+    <section class="first-section">
+        <div class="first-image">
+            <img src="./img.webp.jpg" alt="leave"/ style="width:200px">
         </div>
 
         <div>
@@ -41,6 +85,62 @@
 
             <button> get started</button>
         </div>
+    </section>
+
+    <!--latest products-->
+    <section class="lat-prod">
+        <!--prod 0ne-->
+        <div class="lat-item">
+
+            <div>
+                <img src="./black silk.webp" alt="product one"/>
+            </div>
+             
+            <div class="lat-desc">
+                <h4>
+                    Black silk dress from Australia
+                </h4>
+                <p>The most selling luxury, buy one and get a gift offer!</p>
+                <p>
+                    <span>$450</span>
+                    <span>Buy now</span>
+                </p>
+            </div>
+        </div>
+<!--prod two-->
+<div class="lat-item">
+    <div>
+        <img src="./velvet blaser.jfif" alt="product two"/>
+    </div>
+
+    <div class="lat-desc">
+        <h4>
+            long velvet bazer
+        </h4>
+        <p>
+            This is one of our limited products, hurry before it sells out!
+        </p>
+        <p>
+            <span> Buy now</span>
+            <span>$200</span>
+        </p>
+    </div>
+</div>
+<!--prod three-->
+<div class="lat-item">
+    <div>
+        <img src="./office suit.jfif" alt="product three"/>
+    </div>
+
+    <div class="lat-desc">
+        <h4>Office suit from Italy</h4>
+        <p>The most comfortable two piece ladies suit, try it out for yourself!</p>
+        <p>
+            <span>Buy now</span>
+            <span>$345</span>
+        </p>
+    </div>
+</div>
     </section>
     </body>
 </html>
